@@ -13,6 +13,18 @@
 - Controlla i riferimenti mancanti e dice quale file manca / Detects missing references and names the file
 - Un errore non ferma il batch: riepilogo unico a fine lavoro / One failure doesn't stop the batch
 - Ricerca nell'albero, filtri e preset / Tree search, filters and presets
+- Unione dei PDF in un unico fascicolo / Merge exported PDFs into one booklet (con segnalibri / with bookmarks)
+- Riepilogo prima di esportare con ordine modificabile / Pre-export summary with reorderable list
+- Timbro o filigrana sui PDF / Stamp or watermark on PDFs
+- Coda lavori con rilancio dei falliti / Job queue with retry of failed items
+- Statistiche d'uso locali / Local usage statistics
+- Distinta da modello Excel (livelli, colonne associabili) / BOM from your own Excel template
+- Esporta pacchetto (più formati insieme, salvabili con nome) e raggruppamento dei codici uguali con quantità / Export packages and grouping of identical codes with quantities
+- Esportazione DXF, STEP e distinta base (Excel/CSV) / DXF, STEP and BOM (Excel/CSV) export
+- Spazio di lavoro: trova file con lo stesso codice (nome o Part Number) in cartelle diverse / Workspace: finds files with the same code (name or Part Number) in different folders
+- Esportazione rapida dal nastro di Inventor / One-click quick export from the Inventor ribbon
+- Riepilogo in tempo reale, trascinamento file, scorciatoie / Live summary, drag & drop, keyboard shortcuts
+- Controllo aggiornamenti all'avvio / Update check at startup
 - Tema chiaro e scuro, log su file / Light and dark theme, file log
 
 ## Requisiti / Requirements

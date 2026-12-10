@@ -149,6 +149,16 @@
     .hero-art .out{animation:none; opacity:1;}
   }
 
+
+  /* ---- Galleria schermate reali (le immagini stanno in screenshots/; quelle mancanti non compaiono) ---- */
+  .shots{display:grid; grid-template-columns:repeat(2,1fr); gap:24px; margin-top:36px;}
+  .shots figure{margin:0; border:1px solid var(--line); border-radius:8px; overflow:hidden; background:var(--panel);
+    transition:border-color .2s, transform .2s;}
+  .shots figure:hover{border-color:var(--cyan); transform:translateY(-3px);}
+  .shots img{display:block; width:100%; height:auto;}
+  .shots figcaption{padding:12px 16px; color:var(--text-dim); font-size:.9rem; border-top:1px solid var(--line);}
+  @media (max-width:760px){ .shots{grid-template-columns:1fr;} }
+
   /* ---- Mockup finestra app (illustrazioni, non screenshot reali) ---- */
   .steps{display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:44px;}
   .step .num{font-family:'IBM Plex Mono',monospace; font-size:.78rem; color:var(--cyan); margin-bottom:10px;}
@@ -203,7 +213,7 @@
 
   <div class="titleblock mono" style="grid-column:1/-1">
     <div><span class="k">TIPO</span><span class="v">Utility per Autodesk Inventor</span></div>
-    <div><span class="k">VERSIONE</span><span class="v js-version">1.2.0</span></div>
+    <div><span class="k">VERSIONE</span><span class="v js-version">1.4.0</span></div>
     <div><span class="k">COMPATIBILITÀ</span><span class="v">Inventor 2024–2028</span></div>
     <div><span class="k">PREZZO</span><span class="v">Gratuita</span></div>
   </div>
@@ -309,6 +319,46 @@
     </div>
     <div class="check-row">
       <svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>
+      <div><h3>Riepilogo prima di esportare</h3><p>Un ultimo controllo con l'elenco dei file: puoi cambiare l'ordine trascinando le righe, soprattutto utile per il fascicolo PDF.</p></div>
+    </div>
+    <div class="check-row">
+      <svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>
+      <div><h3>Fascicolo PDF con segnalibri</h3><p>Tutte le tavole in un unico PDF, con un segnalibro per ognuna e la possibilità di eliminare i PDF singoli dopo l'unione.</p></div>
+    </div>
+    <div class="check-row">
+      <svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>
+      <div><h3>Timbro sui PDF</h3><p>Aggiungi una filigrana o una riga a piè di pagina (es. «NON VALIDO PER PRODUZIONE», con data e revisione).</p></div>
+    </div>
+    <div class="check-row">
+      <svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>
+      <div><h3>DXF e STEP per i fornitori</h3><p>Esporta le tavole in DXF e i modelli in STEP, pronti per il taglio laser e la lavorazione.</p></div>
+    </div>
+    <div class="check-row">
+      <svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>
+      <div><h3>Più formati in un colpo solo</h3><p>PDF, DWG, DXF e STEP insieme con «Esporta pacchetto»; salvi le combinazioni con un nome, come «Fornitore laser».</p></div>
+    </div>
+    <div class="check-row">
+      <svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>
+      <div><h3>Quantità chiare</h3><p>I codici uguali si raggruppano in una riga, con la quantità e il totale nell'intero assieme.</p></div>
+    </div>
+    <div class="check-row">
+      <svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>
+      <div><h3>Distinta da un tuo modello Excel</h3><p>Carichi il tuo file Excel una volta: l'app lo ricorda e riempie le sue colonne con struttura a livelli, quantità, materiale, codici e, se vuoi, le foto dei componenti.</p></div>
+    </div>
+    <div class="check-row">
+      <svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>
+      <div><h3>Distinta base in Excel</h3><p>Nome, quantità totale, materiale e stato della tavola di ogni componente, in un file Excel o CSV.</p></div>
+    </div>
+    <div class="check-row">
+      <svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>
+      <div><h3>Coda lavori e rilancio dei falliti</h3><p>Vedi lo stato di ogni file mentre lavora (in corso, completato, errore) e rilanci con un clic solo quelli andati male.</p></div>
+    </div>
+    <div class="check-row">
+      <svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>
+      <div><h3>Statistiche d'uso</h3><p>Quanti file hai elaborato e quanto tempo hai risparmiato (stima). Restano sul tuo PC.</p></div>
+    </div>
+    <div class="check-row">
+      <svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>
       <div><h3>Riepilogo in tempo reale e notifiche</h3><p>Vedi subito quanti componenti hai selezionato, quante tavole sono pronte e quante mancano. A fine lavoro una notifica ti porta alla cartella dei file esportati.</p></div>
     </div>
     <div class="check-row">
@@ -330,6 +380,25 @@
     <span class="mono">Autodesk Inventor 2024–2028</span>
     <span class="mono">Nessuna installazione .NET richiesta</span>
   </div>
+</section>
+
+<section class="wrap" id="schermate">
+  <div class="eyebrow">SCHERMATE</div>
+  <h2>Come si presenta</h2>
+  <p class="section-lead">Finestra principale, riepilogo prima di esportare e distinta: tutto in una sola app.</p>
+  <div class="shots">
+    <figure><img src="screenshots/principale.png" alt="Finestra principale con albero dei componenti, anteprima e barra comandi" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Albero dei componenti, anteprima della tavola e comandi di esportazione.</figcaption></figure>
+    <figure><img src="screenshots/riepilogo.png" alt="Riepilogo prima dell'esportazione" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Riepilogo prima di esportare: controlli cosa parte, poi confermi.</figcaption></figure>
+    <figure><img src="screenshots/distinta.png" alt="Distinta esportata nel modello Excel" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Distinta con livelli, quantità e foto nel tuo modello Excel.</figcaption></figure>
+    <figure><img src="screenshots/impostazioni.png" alt="Impostazioni con ricerca" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Impostazioni a sezioni, con ricerca e colore d'accento.</figcaption></figure>
+  </div>
+  <script>
+    // Se nessuna immagine è presente la sezione sparisce del tutto.
+    window.addEventListener('load', function(){
+      var sec=document.getElementById('schermate');
+      setTimeout(function(){ if(sec && !sec.querySelector('figure')) sec.remove(); }, 800);
+    });
+  </script>
 </section>
 
 <section class="wrap" id="download"><span class="sheet-num">04</span>
@@ -361,7 +430,7 @@
 
 <footer>
   <div class="wrap">
-  <span>InventorBatchPrint · v<span class="js-version">1.3.0</span></span>
+  <span>InventorBatchPrint · v<span class="js-version">1.4.0</span></span>
   <span>Fatta da un ingegnere per chi passa le giornate dentro Inventor.</span>
   <span style="width:100%">Software gratuito, non affiliato né approvato da Autodesk. Autodesk e Inventor sono marchi di Autodesk, Inc.</span>
   </div>
