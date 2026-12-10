@@ -27,6 +27,12 @@
 - Controllo aggiornamenti all'avvio / Update check at startup
 - Tema chiaro e scuro, log su file / Light and dark theme, file log
 
+## Schermate / Screenshots
+
+![Finestra principale / Main window](screenshots/principale.png)
+
+![Impostazioni / Settings](screenshots/impostazioni.png)
+
 ## Requisiti / Requirements
 
 - Windows 10/11 (x64)
