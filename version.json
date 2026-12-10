@@ -1,5 +1,5 @@
 {
-  "version": "1.3.0",
-  "notes": "Unione dei PDF in un fascicolo, controllo aggiornamenti automatico, riepilogo in tempo reale, log ripiegabile, notifiche, scorciatoie e pulsante Feedback.",
+  "version": "1.4.0",
+  "notes": "Spazio di lavoro: trova file con lo stesso codice (nome o Part Number) in cartelle diverse.",
   "url": "https://github.com/Burazz99/Inventorbatchprint/releases/latest"
 }
