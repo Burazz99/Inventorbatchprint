@@ -33,6 +33,8 @@
 
 ![Impostazioni / Settings](screenshots/impostazioni.png)
 
+![Spazio di lavoro / Workspace](screenshots/spazio-lavoro.png)
+
 ## Requisiti / Requirements
 
 - Windows 10/11 (x64)
