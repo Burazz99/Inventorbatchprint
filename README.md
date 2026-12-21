@@ -22,6 +22,9 @@
 - Esporta pacchetto (più formati insieme, salvabili con nome) e raggruppamento dei codici uguali con quantità / Export packages and grouping of identical codes with quantities
 - Esportazione DXF, STEP e distinta base (Excel/CSV) / DXF, STEP and BOM (Excel/CSV) export
 - Spazio di lavoro: trova file con lo stesso codice (nome o Part Number) in cartelle diverse / Workspace: finds files with the same code (name or Part Number) in different folders
+- Controlli prima di esportare (riferimenti mancanti, cartiglio incompleto, nomi doppi) / Pre-export checks
+- Dove è usato un componente / Where-used search
+- Tavole con più fogli: scegli quale esportare o stampare / Multi-sheet drawings: pick the sheet to export or print
 - Esportazione rapida dal nastro di Inventor / One-click quick export from the Inventor ribbon
 - Riepilogo in tempo reale, trascinamento file, scorciatoie / Live summary, drag & drop, keyboard shortcuts
 - Controllo aggiornamenti all'avvio / Update check at startup

@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
-  "notes": "Spazio di lavoro: trova file con lo stesso codice (nome o Part Number) in cartelle diverse.",
+  "version": "1.5.0",
+  "notes": "Controlli prima di esportare, scelta del foglio, «Dove è usato» e indicatore di selezione negli assiemi.",
   "url": "https://github.com/Burazz99/Inventorbatchprint/releases/latest"
 }
